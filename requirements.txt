@@ -1,0 +1,37 @@
+# Core deep learning stack
+torch>=2.1
+transformers>=4.40
+accelerate>=0.30
+datasets>=2.18
+tokenizers>=0.15
+
+# vLLM for fast generation / Best-of-N sampling
+vllm>=0.4
+flash-attn
+
+# Reward modeling helper (used in test_rm_openrlhf.py)
+openrlhf
+
+# Numerical / scientific
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+faiss-gpu  # use faiss-cpu if GPU build is not available
+
+# Plotting and analysis
+matplotlib>=3.7
+seaborn
+pandas
+
+# I/O and utilities
+tqdm
+psutil
+huggingface_hub
+
+# Math evaluation harness (subset of qwen2_5_math_eval/requirements.txt)
+sympy==1.12
+antlr4-python3-runtime==4.11.1
+word2number
+Pebble
+timeout-decorator
+python_dateutil
